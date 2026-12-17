@@ -1,0 +1,34 @@
+{
+  "policy_version": "1.0.0",
+  "audit_window_days": 365,
+  "baseline_parent_framework": "NIST_CSF_2_0",
+  "hours_per_control_test": 4.0,
+  "hours_per_evidence_collection": 2.5,
+  "default_max_evidence_age_days": 90,
+  "strict_mode": false,
+  "comments": {
+    "baseline_parent_framework": "Parent crosswalk baseline used by naive label-only rollups.",
+    "hours_per_control_test": "Conservative estimate for single auditor control walkthrough.",
+    "hours_per_evidence_collection": "Estimated engineering and GRC pull time per artifact.",
+    "strict_mode": "Opt-in CI gate. Off by default because fixture gaps fail intentionally."
+  },
+  "deduplication_rules": {
+    "allow_merge_if_predicate_looser": false,
+    "require_exact_scope_match": true,
+    "require_same_evidence_domain": true
+  },
+  "thresholds": {
+    "max_acceptable_false_assurance_pct": 0.0,
+    "warn_stale_evidence_pct": 10.0,
+    "critical_blast_radius_frameworks": 3
+  },
+  "frameworks": [
+    "NIST_CSF_2_0",
+    "ISO_27001",
+    "SOC_2_TYPE_II",
+    "PCI_DSS_4_0",
+    "HIPAA",
+    "GDPR",
+    "NESA"
+  ]
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.json
+junit.xml
+build/
+dist/
+*.sqlite3
+*.db
+.venv/
+venv/
+reports/

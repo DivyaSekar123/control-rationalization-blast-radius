@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.py linguist-language=Python
+*.sql linguist-language=SQL
+*.sh linguist-language=Shell
+*.html linguist-language=HTML
+*.svg linguist-detectable=false
+*.png binary
+*.gif binary
+docs/experiments/*.json linguist-generated=true
+docs/metrics.json linguist-generated=true
