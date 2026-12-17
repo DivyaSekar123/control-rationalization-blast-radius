@@ -1,0 +1,13 @@
+{
+  "experiment": "exp2_dedup_tradeoff",
+  "unrationalized_tests": 98,
+  "safe_dedup_tests": 63,
+  "naive_dedup_tests": 18,
+  "hours_unrationalized": 637.0,
+  "hours_safe_dedup": 409.5,
+  "hours_naive_dedup": 117.0,
+  "hours_saved_safe": 227.5,
+  "hours_saved_safe_pct": 35.71,
+  "naive_dedup_unsafe_merges": 50,
+  "naive_dedup_false_assurance_cost": 28
+}

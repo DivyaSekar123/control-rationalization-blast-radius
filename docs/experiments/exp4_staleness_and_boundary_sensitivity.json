@@ -1,0 +1,47 @@
+{
+  "experiment": "exp4_staleness_and_boundary_sensitivity",
+  "sweep": [
+    {
+      "max_evidence_age_days": 30,
+      "naive_passing_clauses": 63,
+      "true_passing_clauses": 43,
+      "stale_evidence_clauses": 35,
+      "false_assurance_clauses": 20,
+      "false_assurance_rate_pct": 31.75
+    },
+    {
+      "max_evidence_age_days": 60,
+      "naive_passing_clauses": 93,
+      "true_passing_clauses": 65,
+      "stale_evidence_clauses": 5,
+      "false_assurance_clauses": 28,
+      "false_assurance_rate_pct": 30.11
+    },
+    {
+      "max_evidence_age_days": 90,
+      "naive_passing_clauses": 93,
+      "true_passing_clauses": 65,
+      "stale_evidence_clauses": 5,
+      "false_assurance_clauses": 28,
+      "false_assurance_rate_pct": 30.11
+    },
+    {
+      "max_evidence_age_days": 120,
+      "naive_passing_clauses": 93,
+      "true_passing_clauses": 65,
+      "stale_evidence_clauses": 5,
+      "false_assurance_clauses": 28,
+      "false_assurance_rate_pct": 30.11
+    },
+    {
+      "max_evidence_age_days": 180,
+      "naive_passing_clauses": 98,
+      "true_passing_clauses": 69,
+      "stale_evidence_clauses": 0,
+      "false_assurance_clauses": 29,
+      "false_assurance_rate_pct": 29.59
+    }
+  ],
+  "strict_30d_true_pass": 43,
+  "permissive_180d_true_pass": 69
+}

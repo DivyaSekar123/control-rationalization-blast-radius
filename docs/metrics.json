@@ -1,0 +1,114 @@
+{
+  "metrics": {
+    "tests_total": 76,
+    "coverage_line_pct": 99.78,
+    "total_families": 18,
+    "total_clauses": 98,
+    "naive_passing_clauses": 93,
+    "true_passing_clauses": 65,
+    "false_assurance_clauses": 28,
+    "false_assurance_rate_pct": 30.11,
+    "false_assurance_relaxed_scope": 28,
+    "predicate_only_silent_failures": 24,
+    "scope_shortcut_silent_failures": 4,
+    "stale_evidence_clauses": 5,
+    "scope_mismatch_clauses": 4,
+    "resolution_floor_pct": 1.08,
+    "hours_unrationalized": 637.0,
+    "hours_safe_dedup": 409.5,
+    "hours_saved_safe": 227.5,
+    "hours_saved_safe_pct": 35.71,
+    "naive_dedup_unsafe_merges": 50,
+    "critical_blast_radius_families": 5,
+    "strict_30d_true_pass": 43,
+    "permissive_180d_true_pass": 69
+  },
+  "anchors": {
+    "tests_total": [
+      "{} tests"
+    ],
+    "coverage_line_pct": [
+      "{}% line coverage",
+      "{}%"
+    ],
+    "total_families": [
+      "{} control families",
+      "{} families"
+    ],
+    "total_clauses": [
+      "{} framework clauses",
+      "{} clauses"
+    ],
+    "naive_passing_clauses": [
+      "{}/98 naive",
+      "{} naive passes"
+    ],
+    "true_passing_clauses": [
+      "{}/98 true",
+      "{} true passes"
+    ],
+    "false_assurance_clauses": [
+      "{} silent failures",
+      "{} clauses silently fail"
+    ],
+    "false_assurance_rate_pct": [
+      "{}% of naive passes",
+      "{}%"
+    ],
+    "predicate_only_silent_failures": [
+      "{} predicate-only"
+    ],
+    "scope_shortcut_silent_failures": [
+      "{} scope-shortcut"
+    ],
+    "stale_evidence_clauses": [
+      "{} stale evidence",
+      "{} stale clauses"
+    ],
+    "resolution_floor_pct": [
+      "{}% resolution floor",
+      "1/93 ({}%)"
+    ],
+    "hours_unrationalized": [
+      "{}h unrationalized",
+      "{}h"
+    ],
+    "hours_safe_dedup": [
+      "{}h safe",
+      "{}h"
+    ],
+    "hours_saved_safe": [
+      "saves {}h",
+      "{}h saved"
+    ],
+    "hours_saved_safe_pct": [
+      "{}% reduction",
+      "{}%"
+    ],
+    "naive_dedup_unsafe_merges": [
+      "{} unsafe merges"
+    ],
+    "critical_blast_radius_families": [
+      "{} critical families",
+      "{} families impact"
+    ],
+    "strict_30d_true_pass": [
+      "{} true passes at 30d",
+      "{} at 30d"
+    ],
+    "permissive_180d_true_pass": [
+      "{} true passes at 180d",
+      "{} at 180d"
+    ]
+  },
+  "checked_documents": [
+    "README.md",
+    "CHANGELOG.md",
+    "docs/adr/ADR-001-evidence-predicate-model-over-crosswalk-labels.md",
+    "docs/adr/ADR-002-sqlite-and-stdlib-over-graph-database.md",
+    "docs/adr/ADR-003-offline-grc-adapter-contract.md",
+    "docs/adr/ADR-004-conservative-deduplication-and-opt-in-strict-ci.md",
+    "docs/adr/ADR-005-measurement-boundary-and-fixture-limits.md"
+  ],
+  "note": "Every value is produced by running the test suite and deterministic experiments."
+}

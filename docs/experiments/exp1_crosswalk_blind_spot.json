@@ -1,0 +1,81 @@
+{
+  "experiment": "exp1_crosswalk_blind_spot",
+  "total_families": 18,
+  "total_clauses": 98,
+  "naive_passing_clauses": 93,
+  "true_passing_clauses": 65,
+  "false_assurance_clauses": 28,
+  "false_assurance_rate_pct": 30.11,
+  "false_assurance_relaxed_scope": 28,
+  "false_assurance_rate_relaxed_scope_pct": 30.11,
+  "predicate_only_silent_failures": 24,
+  "scope_shortcut_silent_failures": 4,
+  "stale_evidence_clauses": 5,
+  "scope_mismatch_clauses": 4,
+  "resolution_floor_pct": 1.08,
+  "framework_summary": {
+    "GDPR": {
+      "total_clauses": 6,
+      "naive_passing_clauses": 6,
+      "true_passing_clauses": 3,
+      "false_assurance_clauses": 3,
+      "stale_evidence_clauses": 0,
+      "scope_mismatch_clauses": 0,
+      "false_assurance_rate_pct": 50.0
+    },
+    "HIPAA": {
+      "total_clauses": 13,
+      "naive_passing_clauses": 13,
+      "true_passing_clauses": 9,
+      "false_assurance_clauses": 4,
+      "stale_evidence_clauses": 0,
+      "scope_mismatch_clauses": 1,
+      "false_assurance_rate_pct": 30.77
+    },
+    "ISO_27001": {
+      "total_clauses": 18,
+      "naive_passing_clauses": 17,
+      "true_passing_clauses": 17,
+      "false_assurance_clauses": 0,
+      "stale_evidence_clauses": 1,
+      "scope_mismatch_clauses": 0,
+      "false_assurance_rate_pct": 0.0
+    },
+    "NESA": {
+      "total_clauses": 14,
+      "naive_passing_clauses": 13,
+      "true_passing_clauses": 0,
+      "false_assurance_clauses": 13,
+      "stale_evidence_clauses": 1,
+      "scope_mismatch_clauses": 1,
+      "false_assurance_rate_pct": 100.0
+    },
+    "NIST_CSF_2_0": {
+      "total_clauses": 18,
+      "naive_passing_clauses": 17,
+      "true_passing_clauses": 17,
+      "false_assurance_clauses": 0,
+      "stale_evidence_clauses": 1,
+      "scope_mismatch_clauses": 0,
+      "false_assurance_rate_pct": 0.0
+    },
+    "PCI_DSS_4_0": {
+      "total_clauses": 13,
+      "naive_passing_clauses": 12,
+      "true_passing_clauses": 6,
+      "false_assurance_clauses": 6,
+      "stale_evidence_clauses": 1,
+      "scope_mismatch_clauses": 2,
+      "false_assurance_rate_pct": 50.0
+    },
+    "SOC_2_TYPE_II": {
+      "total_clauses": 16,
+      "naive_passing_clauses": 15,
+      "true_passing_clauses": 13,
+      "false_assurance_clauses": 2,
+      "stale_evidence_clauses": 1,
+      "scope_mismatch_clauses": 0,
+      "false_assurance_rate_pct": 13.33
+    }
+  }
+}

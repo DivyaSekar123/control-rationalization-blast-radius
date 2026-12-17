@@ -1,0 +1,81 @@
+{
+  "experiment": "exp3_blast_radius_propagation",
+  "critical_threshold_frameworks": 3,
+  "critical_blast_radius_families": 5,
+  "max_impacted_frameworks": 5,
+  "top_family_id": "FAM-13",
+  "critical_families": [
+    {
+      "family_id": "FAM-13",
+      "domain": "Network Security",
+      "criticality": "HIGH",
+      "mapped_frameworks": 5,
+      "impacted_frameworks": 5,
+      "silent_failures": 0,
+      "has_stale_evidence": true,
+      "affected_framework_names": [
+        "ISO_27001",
+        "NESA",
+        "NIST_CSF_2_0",
+        "PCI_DSS_4_0",
+        "SOC_2_TYPE_II"
+      ]
+    },
+    {
+      "family_id": "FAM-01",
+      "domain": "Logging & Monitoring",
+      "criticality": "HIGH",
+      "mapped_frameworks": 7,
+      "impacted_frameworks": 3,
+      "silent_failures": 3,
+      "has_stale_evidence": false,
+      "affected_framework_names": [
+        "HIPAA",
+        "NESA",
+        "PCI_DSS_4_0"
+      ]
+    },
+    {
+      "family_id": "FAM-02",
+      "domain": "Identity & Access",
+      "criticality": "HIGH",
+      "mapped_frameworks": 6,
+      "impacted_frameworks": 3,
+      "silent_failures": 3,
+      "has_stale_evidence": false,
+      "affected_framework_names": [
+        "HIPAA",
+        "NESA",
+        "SOC_2_TYPE_II"
+      ]
+    },
+    {
+      "family_id": "FAM-05",
+      "domain": "Identity & Access",
+      "criticality": "HIGH",
+      "mapped_frameworks": 6,
+      "impacted_frameworks": 3,
+      "silent_failures": 3,
+      "has_stale_evidence": false,
+      "affected_framework_names": [
+        "HIPAA",
+        "NESA",
+        "PCI_DSS_4_0"
+      ]
+    },
+    {
+      "family_id": "FAM-11",
+      "domain": "Change Management",
+      "criticality": "MEDIUM",
+      "mapped_frameworks": 5,
+      "impacted_frameworks": 3,
+      "silent_failures": 3,
+      "has_stale_evidence": false,
+      "affected_framework_names": [
+        "NESA",
+        "PCI_DSS_4_0",
+        "SOC_2_TYPE_II"
+      ]
+    }
+  ]
+}
