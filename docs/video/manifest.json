@@ -1,0 +1,23 @@
+{
+  "replay": true,
+  "segments": [
+    {
+      "command": "python3 -m control_blast_radius.cli audit --compare",
+      "exit_code": 0,
+      "duration_seconds": 0.0401,
+      "output_lines": 25
+    },
+    {
+      "command": "python3 -m control_blast_radius.cli audit --strict",
+      "exit_code": 1,
+      "duration_seconds": 0.0394,
+      "output_lines": 25
+    },
+    {
+      "command": "python3 tools/check_numbers.py",
+      "exit_code": 0,
+      "duration_seconds": 0.0184,
+      "output_lines": 1
+    }
+  ]
+}

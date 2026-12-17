@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="control-rationalization-blast-radius hero banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#111c33"/>
+      <stop offset="100%" stop-color="#0f2942"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="16" fill="url(#bg)"/>
+  <g opacity="0.16" stroke="#38bdf8" stroke-width="1.5" fill="none">
+    <circle cx="1010" cy="140" r="95"/>
+    <circle cx="1010" cy="140" r="62"/>
+    <circle cx="1010" cy="140" r="30"/>
+    <line x1="915" y1="140" x2="1105" y2="140"/>
+    <line x1="1010" y1="45" x2="1010" y2="235"/>
+    <line x1="943" y1="73" x2="1077" y2="207"/>
+    <line x1="1077" y1="73" x2="943" y2="207"/>
+  </g>
+  <g fill="#f43f5e" opacity="0.85">
+    <circle cx="1010" cy="78" r="6"/>
+    <circle cx="1062" cy="140" r="6"/>
+    <circle cx="966" cy="184" r="6"/>
+  </g>
+  <circle cx="1010" cy="140" r="8" fill="#38bdf8"/>
+  <text x="64" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2" fill="#7dd3fc">EVIDENCE-AWARE GRC ENGINEERING CASE STUDY</text>
+  <text x="64" y="146" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="url(#titleGrad)">control-rationalization-blast-radius</text>
+  <text x="64" y="188" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#cbd5e1">Detect silent false assurance when a passing parent control masks stricter</text>
+  <text x="64" y="216" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#cbd5e1">HIPAA, GDPR, PCI DSS 4.0, and NESA clauses across a 7-framework crosswalk.</text>
+  <rect x="64" y="236" width="210" height="4" rx="2" fill="#38bdf8"/>
+  <text x="900" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#94a3b8">Divya Sekar | Offline Python + SQLite</text>
+</svg>

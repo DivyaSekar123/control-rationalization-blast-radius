@@ -28,8 +28,7 @@
       "{} tests"
     ],
     "coverage_line_pct": [
-      "{}% line coverage",
-      "{}%"
+      "{}% line coverage"
     ],
     "total_families": [
       "{} control families",
@@ -52,8 +51,7 @@
       "{} clauses silently fail"
     ],
     "false_assurance_rate_pct": [
-      "{}% of naive passes",
-      "{}%"
+      "{}% of naive passes"
     ],
     "predicate_only_silent_failures": [
       "{} predicate-only"
@@ -70,20 +68,17 @@
       "1/93 ({}%)"
     ],
     "hours_unrationalized": [
-      "{}h unrationalized",
-      "{}h"
+      "{}h unrationalized"
     ],
     "hours_safe_dedup": [
-      "{}h safe",
-      "{}h"
+      "{}h safe"
     ],
     "hours_saved_safe": [
       "saves {}h",
       "{}h saved"
     ],
     "hours_saved_safe_pct": [
-      "{}% reduction",
-      "{}%"
+      "{}% reduction"
     ],
     "naive_dedup_unsafe_merges": [
       "{} unsafe merges"
