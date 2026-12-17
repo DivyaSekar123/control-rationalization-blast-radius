@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/divya-sekar/control-rationalization-blast-radius/actions/workflows/ci.yml"><img src="https://github.com/divya-sekar/control-rationalization-blast-radius/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://divya-sekar.github.io/control-rationalization-blast-radius/"><img src="https://img.shields.io/badge/Interactive-Explorer-0284c7" alt="Interactive Explorer"></a>
+  <a href="https://github.com/DivyaSekar123/control-rationalization-blast-radius/actions/workflows/ci.yml"><img src="https://github.com/DivyaSekar123/control-rationalization-blast-radius/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://DivyaSekar123.github.io/control-rationalization-blast-radius/"><img src="https://img.shields.io/badge/Interactive-Explorer-0284c7" alt="Interactive Explorer"></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.11%20|%203.12%20|%203.13-3776ab" alt="Python"></a>
   <a href="docs/metrics.json"><img src="https://img.shields.io/badge/Tests-76%20passing-16a34a" alt="Tests"></a>
   <a href="docs/metrics.json"><img src="https://img.shields.io/badge/Coverage-99.78%25-16a34a" alt="Coverage"></a>
@@ -40,7 +40,7 @@ All figures are produced by **76 tests** with **99.78% line coverage** and four 
 Prerequisites: Python 3.11+ (zero external runtime packages; `pyyaml` is optional for YAML workflow validation, and `matplotlib`/`pillow` are only needed to regenerate charts and preview images).
 
 ```bash
-git clone https://github.com/divya-sekar/control-rationalization-blast-radius.git
+git clone https://github.com/DivyaSekar123/control-rationalization-blast-radius.git
 cd control-rationalization-blast-radius
 
 # 1. Produce the headline comparison table (no network, no API keys)
