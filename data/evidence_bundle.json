@@ -1,0 +1,239 @@
+{
+  "schema_version": "1.0.0",
+  "artifacts": [
+    {
+      "evidence_id": "EV-01",
+      "family_id": "FAM-01",
+      "evidence_domain": "siem_logs",
+      "scope_tag": "enterprise",
+      "age_days": 42,
+      "max_age_days": 90,
+      "attributes": {
+        "log_retention_days": 180
+      },
+      "source_system": "siem",
+      "owner_team": "SecOps"
+    },
+    {
+      "evidence_id": "EV-02",
+      "family_id": "FAM-02",
+      "evidence_domain": "iam_uar",
+      "scope_tag": "enterprise",
+      "age_days": 35,
+      "max_age_days": 90,
+      "attributes": {
+        "review_cadence_days": 150
+      },
+      "source_system": "iga",
+      "owner_team": "IAM"
+    },
+    {
+      "evidence_id": "EV-03",
+      "family_id": "FAM-03",
+      "evidence_domain": "ir_runbook",
+      "scope_tag": "enterprise",
+      "age_days": 28,
+      "max_age_days": 90,
+      "attributes": {
+        "breach_notify_hours": 120
+      },
+      "source_system": "ir_hub",
+      "owner_team": "CSIRT"
+    },
+    {
+      "evidence_id": "EV-04",
+      "family_id": "FAM-04",
+      "evidence_domain": "kms_config",
+      "scope_tag": "enterprise",
+      "age_days": 22,
+      "max_age_days": 90,
+      "attributes": {
+        "key_rotation_days": 365
+      },
+      "source_system": "kms",
+      "owner_team": "Platform"
+    },
+    {
+      "evidence_id": "EV-05",
+      "family_id": "FAM-05",
+      "evidence_domain": "idp_policy",
+      "scope_tag": "enterprise",
+      "age_days": 14,
+      "max_age_days": 90,
+      "attributes": {
+        "mfa_coverage_pct": 96
+      },
+      "source_system": "idp",
+      "owner_team": "IAM"
+    },
+    {
+      "evidence_id": "EV-06",
+      "family_id": "FAM-06",
+      "evidence_domain": "vuln_scanner",
+      "scope_tag": "enterprise",
+      "age_days": 19,
+      "max_age_days": 90,
+      "attributes": {
+        "critical_patch_days": 24
+      },
+      "source_system": "qualys",
+      "owner_team": "SecOps"
+    },
+    {
+      "evidence_id": "EV-07",
+      "family_id": "FAM-07",
+      "evidence_domain": "cloud_config",
+      "scope_tag": "enterprise",
+      "age_days": 18,
+      "max_age_days": 90,
+      "attributes": {
+        "in_region_residency": false
+      },
+      "source_system": "aws_cfg",
+      "owner_team": "Cloud"
+    },
+    {
+      "evidence_id": "EV-08",
+      "family_id": "FAM-08",
+      "evidence_domain": "tprm_registry",
+      "scope_tag": "enterprise",
+      "age_days": 40,
+      "max_age_days": 90,
+      "attributes": {
+        "vendor_review_days": 320
+      },
+      "source_system": "tprm",
+      "owner_team": "GRC"
+    },
+    {
+      "evidence_id": "EV-09",
+      "family_id": "FAM-09",
+      "evidence_domain": "dr_reports",
+      "scope_tag": "enterprise",
+      "age_days": 55,
+      "max_age_days": 90,
+      "attributes": {
+        "dr_test_days": 290
+      },
+      "source_system": "bcm",
+      "owner_team": "Infra"
+    },
+    {
+      "evidence_id": "EV-10",
+      "family_id": "FAM-10",
+      "evidence_domain": "privacy_ops",
+      "scope_tag": "pii",
+      "age_days": 12,
+      "max_age_days": 90,
+      "attributes": {
+        "dsr_sla_days": 26
+      },
+      "source_system": "privacy",
+      "owner_team": "Legal"
+    },
+    {
+      "evidence_id": "EV-11",
+      "family_id": "FAM-11",
+      "evidence_domain": "change_tickets",
+      "scope_tag": "enterprise",
+      "age_days": 25,
+      "max_age_days": 90,
+      "attributes": {
+        "sample_coverage_pct": 88
+      },
+      "source_system": "jira",
+      "owner_team": "EngOps"
+    },
+    {
+      "evidence_id": "EV-12",
+      "family_id": "FAM-12",
+      "evidence_domain": "lms_training",
+      "scope_tag": "enterprise",
+      "age_days": 60,
+      "max_age_days": 90,
+      "attributes": {
+        "completion_pct": 97
+      },
+      "source_system": "lms",
+      "owner_team": "PeopleOps"
+    },
+    {
+      "evidence_id": "EV-13",
+      "family_id": "FAM-13",
+      "evidence_domain": "fw_reviews",
+      "scope_tag": "enterprise",
+      "age_days": 125,
+      "max_age_days": 90,
+      "attributes": {
+        "fw_review_days": 140
+      },
+      "source_system": "fw_mgr",
+      "owner_team": "NetSec"
+    },
+    {
+      "evidence_id": "EV-14",
+      "family_id": "FAM-14",
+      "evidence_domain": "dlp_console",
+      "scope_tag": "enterprise",
+      "age_days": 16,
+      "max_age_days": 90,
+      "attributes": {
+        "dlp_enabled": true
+      },
+      "source_system": "dlp",
+      "owner_team": "SecOps"
+    },
+    {
+      "evidence_id": "EV-15",
+      "family_id": "FAM-15",
+      "evidence_domain": "tls_scan",
+      "scope_tag": "enterprise",
+      "age_days": 10,
+      "max_age_days": 90,
+      "attributes": {
+        "min_tls_version": 1.2
+      },
+      "source_system": "ssllabs",
+      "owner_team": "NetSec"
+    },
+    {
+      "evidence_id": "EV-16",
+      "family_id": "FAM-16",
+      "evidence_domain": "edr_console",
+      "scope_tag": "enterprise",
+      "age_days": 7,
+      "max_age_days": 90,
+      "attributes": {
+        "edr_coverage_pct": 98
+      },
+      "source_system": "edr",
+      "owner_team": "SecOps"
+    },
+    {
+      "evidence_id": "EV-17",
+      "family_id": "FAM-17",
+      "evidence_domain": "backup_ops",
+      "scope_tag": "enterprise",
+      "age_days": 20,
+      "max_age_days": 90,
+      "attributes": {
+        "backup_retention_days": 60
+      },
+      "source_system": "backup",
+      "owner_team": "Infra"
+    },
+    {
+      "evidence_id": "EV-18",
+      "family_id": "FAM-18",
+      "evidence_domain": "hr_iam_sync",
+      "scope_tag": "enterprise",
+      "age_days": 15,
+      "max_age_days": 90,
+      "attributes": {
+        "deprov_hours": 18
+      },
+      "source_system": "iga",
+      "owner_team": "IAM"
+    }
+  ]
+}
