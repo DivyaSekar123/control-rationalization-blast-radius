@@ -1,8 +1,8 @@
 """Deterministic 7-framework control crosswalk and evidence fixture generator.
 
 Produces a realistic enterprise GRC corpus spanning NIST CSF 2.0, ISO 27001,
-SOC 2 Type II, PCI DSS 4.0, HIPAA, GDPR, and NESA with deliberate awkward cases
-where parent controls pass while stricter child clauses silently fail.
+SOC 2 Type II, PCI DSS 4.0, HIPAA, GDPR, and NESA with deliberate awkward cases:
+strictness asymmetry, 3 scope-mismatch shortcuts, and 1 stale evidence family.
 """
 
 from __future__ import annotations
@@ -15,6 +15,15 @@ from control_blast_radius.models import (
     EvidenceArtifact,
     FrameworkClause,
 )
+
+# Deliberate scope-mismatch shortcuts modeled on real audit fieldwork errors:
+# (family_id, omitted_scope_tag) falls back to the family's baseline evidence.
+SCOPE_SHORTCUTS: set[tuple[str, str]] = {
+    ("FAM-01", "cde"),
+    ("FAM-01", "ephi"),
+    ("FAM-05", "uae_prod"),
+    ("FAM-11", "cde"),
+}
 
 FAMILY_SPECS: list[dict] = [
     {
@@ -429,9 +438,11 @@ def build_default_corpus() -> tuple[
                 criticality=spec["criticality"],
             )
         )
+        scopes_in_family: set[str] = set()
         for idx, (fw, (ctrl_ref, threshold, scope_tag, rationale)) in enumerate(
             spec["thresholds"].items(), start=1
         ):
+            scopes_in_family.add(scope_tag)
             clauses.append(
                 FrameworkClause(
                     clause_id=f"{family_id}-{fw}-{idx:02d}",
@@ -447,13 +458,32 @@ def build_default_corpus() -> tuple[
                     rationale=rationale,
                 )
             )
-        for ev_id, scope_tag, age_days, max_age_days, attrs, src, owner in spec["evidence"]:
+        base_ev_id, base_scope, age_days, max_age_days, attrs, src, owner = spec["evidence"][0]
+        evidence.append(
+            EvidenceArtifact(
+                evidence_id=base_ev_id,
+                family_id=family_id,
+                evidence_domain=spec["evidence_domain"],
+                scope_tag=base_scope,
+                age_days=age_days,
+                max_age_days=max_age_days,
+                attributes=dict(attrs),
+                source_system=src,
+                owner_team=owner,
+            )
+        )
+        # Create matching scoped artifacts except for deliberate scope-shortcut cases.
+        for extra_scope in sorted(scopes_in_family):
+            if extra_scope == base_scope:
+                continue
+            if (family_id, extra_scope) in SCOPE_SHORTCUTS:
+                continue
             evidence.append(
                 EvidenceArtifact(
-                    evidence_id=ev_id,
+                    evidence_id=f"{base_ev_id}-{extra_scope.upper()}",
                     family_id=family_id,
                     evidence_domain=spec["evidence_domain"],
-                    scope_tag=scope_tag,
+                    scope_tag=extra_scope,
                     age_days=age_days,
                     max_age_days=max_age_days,
                     attributes=dict(attrs),
